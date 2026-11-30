@@ -2,7 +2,7 @@
 id: 2026-12-04-lovable-build-workshop-aspire
 title: "Got an idea? Let's build it with Lovable @Aspire"
 category: community
-status: full
+status: waitlist
 start: 2026-12-04T08:30:00+08:00
 end: 2026-12-04T11:00:00+08:00
 format: offline
@@ -31,7 +31,7 @@ card:
   highlights: "40 人小班动手工作坊"
 unverified: []
 source_url: https://luma.com/5e9oxw33
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
