@@ -1,6 +1,7 @@
 ---
 id: 2026-12-03-ai-tinkerers-supabase-temus
 title: "Builder Show & Tell with Supabase and Temus"
+display_title: "Builder Show & Tell: Supabase × Temus"
 category: tech
 status: waitlist
 start: 2026-12-03T17:30:00+08:00

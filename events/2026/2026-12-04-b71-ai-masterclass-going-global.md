@@ -1,6 +1,7 @@
 ---
 id: 2026-12-04-b71-ai-masterclass-going-global
 title: "AI Masterclass: Going Global from Day One | Powered by Google for Startups"
+display_title: "AI Masterclass: Going Global"
 category: community
 status: open
 start: 2026-12-04T16:00:00+08:00

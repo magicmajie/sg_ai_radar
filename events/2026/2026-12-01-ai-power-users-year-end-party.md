@@ -1,12 +1,14 @@
 ---
 id: 2026-12-01-ai-power-users-year-end-party
 title: "AI Power Users Year-End Party: Mingle and/or Code"
+display_title: "AI Power Users Year-End Party"
 category: community
 status: open
 start: 2026-12-01T19:00:00+08:00
 end: 2026-12-02T00:00:00+08:00
 format: offline
 venue:
+  area: Central
   name: "Black Sheep & Co"
   address: "26 Haji Lane, Singapore"
   tba: false

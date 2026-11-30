@@ -7,6 +7,7 @@ start: 2026-12-12T14:00:00+08:00
 end: 2026-12-12T16:00:00+08:00
 format: offline
 venue:
+  area: Central
   name: "Two Blur Guys"
   address: "387 Jalan Besar, Level 1 Backyard Area, Singapore 209002"
   tba: false

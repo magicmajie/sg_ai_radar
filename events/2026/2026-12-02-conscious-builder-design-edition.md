@@ -1,6 +1,7 @@
 ---
 id: 2026-12-02-conscious-builder-design-edition
 title: "Conscious Builder Community #3 — The Design Edition: Principles & Practice"
+display_title: "Conscious Builder Community #3"
 category: community
 status: waitlist
 start: 2026-12-02T14:00:00+08:00

@@ -1,6 +1,7 @@
 ---
 id: 2026-12-04-lovable-build-workshop-aspire
 title: "Got an idea? Let's build it with Lovable @Aspire"
+display_title: "Build Your Idea with Lovable @Aspire"
 category: community
 status: waitlist
 start: 2026-12-04T08:30:00+08:00

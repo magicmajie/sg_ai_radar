@@ -1,6 +1,7 @@
 ---
 id: 2026-12-01-paper-club-platonic-representation
 title: "Do Different Models Learn the Same World?"
+display_title: "Do Models Learn the Same World?"
 category: tech
 status: open
 start: 2026-12-01T15:00:00+08:00

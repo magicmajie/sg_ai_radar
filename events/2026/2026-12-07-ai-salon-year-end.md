@@ -8,6 +8,7 @@ start: 2026-12-07T18:00:00+08:00
 end: 2026-12-07T21:00:00+08:00
 format: offline
 venue:
+  area: One-North
   name: "The Meeting Point"
   address: "73B Ayer Rajah Crescent, Singapore 139966"
   tba: false

@@ -1,12 +1,14 @@
 ---
 id: 2026-12-10-ai-on-the-line
 title: "AI On The Line: Transforming Operations with AI"
+display_title: "AI On The Line"
 category: community
 status: open
 start: 2026-12-10T18:00:00+08:00
 end: 2026-12-10T21:30:00+08:00
 format: offline
 venue:
+  area: Central
   name: "The Vortex Space"
   address: "20 Jalan Kilang, Level 4, Singapore 159418"
   tba: false

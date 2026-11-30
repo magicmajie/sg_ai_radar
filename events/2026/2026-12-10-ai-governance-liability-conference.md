@@ -1,6 +1,7 @@
 ---
 id: 2026-12-10-ai-governance-liability-conference
 title: "The Good, the Bad and the Ugly of Artificial Intelligence: Governance and Liability"
+display_title: "AI Governance and Liability"
 category: community
 status: open
 start: 2026-12-10T09:30:00+08:00

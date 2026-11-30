@@ -8,6 +8,7 @@ start: 2026-12-02T18:00:00+08:00
 end: 2026-12-02T21:00:00+08:00
 format: offline
 venue:
+  area: CBD
   name: "SGInnovate"
   address: "32 Carpenter Street, Singapore 059911"
   tba: false

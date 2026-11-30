@@ -1,6 +1,7 @@
 ---
 id: 2026-12-12-claude-ai-work-business
 title: "Claude AI for Work and Business: The Complete Toolkit in One Day"
+display_title: "Claude AI for Work and Business"
 category: tech
 status: open
 start: 2026-12-12T10:00:00+08:00

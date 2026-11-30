@@ -1,6 +1,7 @@
 ---
 id: 2026-12-11-women-who-ai-show-and-tell
 title: "Women who AI: Show & Tell over Snacks & Stories"
+display_title: "Women who AI: Show & Tell"
 category: community
 status: waitlist
 start: 2026-12-11T19:00:00+08:00

@@ -1,6 +1,7 @@
 ---
 id: 2026-12-03-ads-ai-2027-predictions
 title: "Ads & AI Singapore Meetup # 14: 2027 Predictions"
+display_title: "Ads & AI Meetup #14: 2027 Predictions"
 category: community
 status: open
 start: 2026-12-03T18:30:00+08:00
