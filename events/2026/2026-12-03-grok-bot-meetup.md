@@ -5,7 +5,6 @@ category: tech
 status: open
 start: 2026-12-03T18:00:00+08:00
 end: 2026-12-03T21:00:00+08:00
-doors_open: 2026-12-03T18:00:00+08:00
 format: offline
 venue:
   name: ""
