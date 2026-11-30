@@ -28,7 +28,7 @@ card:
   highlights: "两天学术报告及圆桌讨论"
 unverified: ["language"]
 source_url: https://law.nus.edu.sg/trail/trailaidec2026-registration/
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
