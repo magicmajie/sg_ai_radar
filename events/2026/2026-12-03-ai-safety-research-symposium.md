@@ -32,7 +32,7 @@ card:
 speakers: ["Jess Bergs（UK AI Security Institute）", "Lukas Struppek（FAR.AI）"]
 unverified: []
 source_url: https://luma.com/tivp43yk
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
