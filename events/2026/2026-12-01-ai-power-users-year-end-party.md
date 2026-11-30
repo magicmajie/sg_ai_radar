@@ -30,7 +30,7 @@ card:
   highlights: "可选组队开发及项目短讲"
 unverified: ["language"]
 source_url: https://luma.com/u1gxapjq
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
