@@ -16,7 +16,8 @@
 | `scripts/build_site.py` | 从 `events/`、`issues/` 生成网站 | Claude |
 | `scripts/duplicates.py` | 查找重复的活动文件（构建时自动运行，也可单独运行） | Claude |
 | `.github/workflows/` | 自动构建和部署到 GitHub Pages（推送后、每天 00:05 新加坡时间） | Claude |
-| `issues/*/publish/` | 发布素材包（待建） | Claude |
+| `scripts/build_publish.py` | 检查一期的数据和图片，生成发布素材包：`python3 scripts/build_publish.py 2026-11-30` | Claude |
+| `issues/*/publish/` | 发布素材包：小红书标题、正文和群消息（图片用同一期的 `images/`） | Claude |
 
 **提交数据前请先阅读 [docs/DATA_SPEC.md](docs/DATA_SPEC.md)。**
 
