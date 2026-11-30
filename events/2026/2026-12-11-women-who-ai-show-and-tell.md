@@ -2,7 +2,7 @@
 id: 2026-12-11-women-who-ai-show-and-tell
 title: "Women who AI: Show & Tell over Snacks & Stories"
 category: community
-status: open
+status: waitlist
 start: 2026-12-11T19:00:00+08:00
 end: 2026-12-11T21:00:00+08:00
 format: offline
@@ -31,7 +31,7 @@ card:
   highlights: "真实案例分享、问答和轻食交流"
 unverified: []
 source_url: https://luma.com/oeg9u81i
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
@@ -42,3 +42,6 @@ verified_at: 2026-11-27
 
 ## 注意事项
 收费活动，报名需审核。
+
+## 注意事项
+官方明确仅限女性参加；目前可加入候补。
