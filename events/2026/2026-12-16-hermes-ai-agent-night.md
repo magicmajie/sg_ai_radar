@@ -31,7 +31,7 @@ card:
   highlights: "现场 Demo、架构讲解与讨论"
 unverified: []
 source_url: https://luma.com/3ytnlt4r
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
