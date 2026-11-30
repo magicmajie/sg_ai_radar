@@ -31,7 +31,7 @@ card:
   highlights: "两个真实系统的设计取舍分享"
 unverified: []
 source_url: https://luma.com/ovr73db6
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
