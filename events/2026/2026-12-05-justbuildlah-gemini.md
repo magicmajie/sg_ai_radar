@@ -7,10 +7,10 @@ start: 2026-12-05T08:30:00+08:00
 end: 2026-12-05T18:30:00+08:00
 format: offline
 venue:
-  name: "Google Singapore"
+  name: ""
   address: ""
   area: West
-  tba: false
+  tba: true
 organizer:
   name: "AI Evenings"
 event_type: hackathon
@@ -29,9 +29,9 @@ card:
   audience: "开发者和无编程背景的 AI 构建者"
   theme: "用 Gemini 做出每天会用的产品"
   highlights: "分赛道黑客松、导师与现金奖"
-unverified: ["venue"]
+unverified: []
 source_url: https://luma.com/6k3jow8e
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
