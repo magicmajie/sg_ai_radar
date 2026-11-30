@@ -15,7 +15,7 @@ organizer:
   name: "Devin Singapore Community"
 event_type: meetup
 topics: ["ai-coding","agents"]
-labels: ["AI Coding","Agent"]
+labels: ["AI 编程","Agent"]
 language: unknown
 price:
   type: unknown
@@ -40,4 +40,4 @@ verified_at: 2026-11-30
 适合关注 AI 编程工具和本地开发者社群的人。
 
 ## 注意事项
-官方说明在 SGInnovate 举行，具体地址需报名后查看；Luma 主办社区为 Devin Singapore Community；SGInnovate 官网确认场地。
+Luma 主办社区为 Devin Singapore Community；SGInnovate 官网确认场地，报名仍需审核。
