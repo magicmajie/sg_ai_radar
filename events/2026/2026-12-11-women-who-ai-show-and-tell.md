@@ -19,7 +19,7 @@ labels: ["女性", "分享"]
 language: en
 price:
   type: paid
-  note: "SGD 20–36"
+  note: "SGD 20；双人票 SGD 36"
 registration:
   url: https://luma.com/oeg9u81i
   platform: luma

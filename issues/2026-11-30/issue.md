@@ -4,8 +4,9 @@ status: draft
 publish_date: '2026-11-30'
 period_start: '2026-11-30'
 period_end: '2026-12-13'
-xhs_title: 🇸🇬未来两周18场AI活动
+xhs_title: 🇸🇬未来两周20场AI活动
 events:
+- 2026-12-01-paper-club-platonic-representation
 - 2026-12-01-ai-power-users-year-end-party
 - 2026-12-02-conscious-builder-design-edition
 - 2026-12-02-knowing-when-not-to-use-ai
@@ -13,6 +14,7 @@ events:
 - 2026-12-03-ai-safety-research-symposium
 - 2026-12-03-ai-tinkerers-supabase-temus
 - 2026-12-03-grok-bot-meetup
+- 2026-12-03-ads-ai-2027-predictions
 - 2026-12-04-lovable-build-workshop-aspire
 - 2026-12-04-b71-ai-masterclass-going-global
 - 2026-12-04-lorong-ai-side-quest
@@ -45,17 +47,17 @@ images:
 
 ## 小红书正文
 
-整理了新加坡11月30日至12月13日的18场AI活动。
+整理了新加坡11月30日至12月13日的20场AI活动。
 【活动列表】
 技术方向涵盖 Coding Agent、AI 安全、架构取舍和动手开发；创业与社群方向有年终交流、产品设计及企业应用。部分活动需审核或已进入候补，信息以官方报名页为准。
 #新加坡 #新加坡AI活动 #人工智能 #AI #新加坡生活
 
 ## 群消息
 
-新加坡 AI 活动｜11.30–12.13（18场）
+新加坡 AI 活动｜11.30–12.13（20场）
 【活动列表】
 详情和报名方式：https://radar.aiyosg.com/
 
 ## 给工程侧的备注
 
-AI Tinkerers 的 Luma 日期为12月3日，另一个主办方页面正文出现12月16日，发布前请复核。图片以 ZIP 交付，待工程侧提交及检查。
+AI Tinkerers 日期已复核：Luma、主办方页面标题和结构化数据均为12月3日，仅正文残留12月16日，按12月3日发布。图片以 ZIP 交付，待工程侧提交及检查。

@@ -18,7 +18,8 @@ topics: ["ai-coding","agents"]
 labels: ["AI 编程","Agent"]
 language: unknown
 price:
-  type: unknown
+  type: free
+  note: ""
 registration:
   url: https://luma.com/hpytnjb1
   platform: luma
@@ -28,7 +29,7 @@ card:
   audience: 关注 AI 编程工具的开发者
   theme: Coding Agent 与软件开发
   highlights: 开发者社区 Meetup，具体议程待公布
-unverified: ["price","language"]
+unverified: ["language"]
 source_url: https://luma.com/hpytnjb1
 verified_at: 2026-11-30
 ---

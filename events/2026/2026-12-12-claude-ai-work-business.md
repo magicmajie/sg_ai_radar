@@ -13,8 +13,8 @@ topics: ["ai-coding","ai-business"]
 labels: ["Claude","实操"]
 language: unknown
 price:
-  type: unknown
-  note: ""
+  type: paid
+  note: "SGD 40"
 registration:
   url: https://www.eventbrite.sg/e/claude-ai-for-work-and-business-the-complete-toolkit-in-one-day-tickets-2003045938322
   platform: eventbrite
@@ -23,7 +23,7 @@ card:
   audience: "希望用 Claude 改善工作的人"
   theme: "Claude 工作流及工具实践"
   highlights: "Projects、Artifacts、Skills 与代码演示"
-unverified: ["price","language"]
+unverified: ["language"]
 source_url: https://www.eventbrite.sg/e/claude-ai-for-work-and-business-the-complete-toolkit-in-one-day-tickets-2003045938322
 verified_at: 2026-11-30
 ---
@@ -35,4 +35,4 @@ verified_at: 2026-11-30
 Projects、Artifacts、Skills 与代码演示，适合希望用 Claude 改善工作的人。
 
 ## 注意事项
-官方说明最低开班人数须在12月5日前达到，否则退款。费用待核实。
+官方说明最低开班人数须在12月5日前达到，否则退款。

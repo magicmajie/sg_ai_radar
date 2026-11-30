@@ -21,7 +21,8 @@ topics: ["ai-startup","community"]
 labels: ["创业","交流"]
 language: unknown
 price:
-  type: unknown
+  type: free
+  note: ""
 registration:
   url: https://luma.com/AI-Salon-Singapore-December-2026
   platform: luma
@@ -31,7 +32,7 @@ card:
   audience: AI 创业者、开发者及生态参与者
   theme: 2027 年 AI 技术与商业机会
   highlights: 圆桌、60 秒项目短讲及自由交流
-unverified: ["price","language"]
+unverified: ["language"]
 source_url: https://luma.com/AI-Salon-Singapore-December-2026
 verified_at: 2026-11-30
 ---

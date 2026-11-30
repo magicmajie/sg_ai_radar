@@ -17,8 +17,8 @@ topics: ["agents","ai-coding","ai-policy"]
 labels: ["Agent","安全"]
 language: unknown
 price:
-  type: unknown
-  note: ""
+  type: free
+  note: "可自愿捐款 SGD 10"
 registration:
   url: https://luma.com/qb8i6riw
   platform: luma
@@ -28,7 +28,7 @@ card:
   audience: "AI 开发者及安全实践者"
   theme: "Agent 安全与可信开发"
   highlights: "动手练习与技术交流"
-unverified: ["price","language"]
+unverified: ["language"]
 source_url: https://luma.com/qb8i6riw
 verified_at: 2026-11-30
 ---

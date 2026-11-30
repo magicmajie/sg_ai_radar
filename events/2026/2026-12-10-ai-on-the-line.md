@@ -17,18 +17,18 @@ topics: ["ai-business","ai-product"]
 labels: ["企业AI","运营"]
 language: unknown
 price:
-  type: unknown
-  note: ""
+  type: paid
+  note: "SGD 40.91"
 registration:
-  url: https://www.eventbrite.sg/e/ai-on-the-line-transforming-operations-with-ai-tickets-2004989572785?aff=ebdssbdestsearch
+  url: https://www.eventbrite.sg/e/ai-on-the-line-transforming-operations-with-ai-tickets-2004989572785
   platform: eventbrite
   note: "活动页报名"
 card:
   audience: "物流及制造业从业者"
   theme: "AI 在企业运营中的应用"
   highlights: "案例分享与行业交流"
-unverified: ["price","language"]
-source_url: https://www.eventbrite.sg/e/ai-on-the-line-transforming-operations-with-ai-tickets-2004989572785?aff=ebdssbdestsearch
+unverified: ["language"]
+source_url: https://www.eventbrite.sg/e/ai-on-the-line-transforming-operations-with-ai-tickets-2004989572785
 verified_at: 2026-11-30
 ---
 
