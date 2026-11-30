@@ -31,7 +31,7 @@ card:
   highlights: "专注开发时间与结尾成果分享"
 unverified: []
 source_url: https://luma.com/uc2a3lb5
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
