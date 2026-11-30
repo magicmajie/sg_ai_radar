@@ -1,6 +1,6 @@
 ---
 id: 2026-12-22-div0-aisq-workshop
-title: "Div0 AISQ Workshop"
+title: "{div0-AISQ} Workshop — the builders’ Christmas special"
 category: tech
 status: open
 start: 2026-12-22T18:30:00+08:00
