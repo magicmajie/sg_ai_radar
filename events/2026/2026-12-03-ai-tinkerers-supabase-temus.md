@@ -2,7 +2,7 @@
 id: 2026-12-03-ai-tinkerers-supabase-temus
 title: "Builder Show & Tell with Supabase and Temus"
 category: tech
-status: full
+status: waitlist
 start: 2026-12-03T17:30:00+08:00
 end: 2026-12-03T20:30:00+08:00
 format: offline
@@ -36,7 +36,7 @@ partners:
     role: venue
 unverified: []
 source_url: https://luma.com/lsp2rnhf
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
