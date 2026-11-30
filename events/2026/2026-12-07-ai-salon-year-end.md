@@ -33,7 +33,7 @@ card:
   highlights: 圆桌、60 秒项目短讲及自由交流
 unverified: ["price","language"]
 source_url: https://luma.com/AI-Salon-Singapore-December-2026
-verified_at: 2026-11-26
+verified_at: 2026-11-30
 ---
 
 ## 简介
