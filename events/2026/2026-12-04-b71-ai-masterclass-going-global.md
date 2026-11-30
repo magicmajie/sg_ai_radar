@@ -31,7 +31,7 @@ card:
   highlights: "创始人经验分享与 Google 技术讲解"
 unverified: []
 source_url: https://luma.com/eoe28qp5
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
