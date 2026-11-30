@@ -14,7 +14,7 @@ organizer:
   name: "AI Power Users"
 event_type: networking
 topics: ["community","ai-coding","ai-startup"]
-labels: ["交流","AI Coding"]
+labels: ["交流","AI 编程"]
 language: unknown
 price:
   type: free
