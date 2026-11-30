@@ -5,6 +5,7 @@ category: tech
 status: open
 start: 2026-12-03T18:00:00+08:00
 end: 2026-12-03T21:00:00+08:00
+doors_open: 2026-12-03T18:00:00+08:00
 format: offline
 venue:
   name: ""
@@ -32,9 +33,9 @@ card:
 partners:
   - name: "Airwallex for Startups"
     role: sponsor
-unverified: ["organizer"]
+unverified: []
 source_url: https://luma.com/grokbotmeetupsg
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
