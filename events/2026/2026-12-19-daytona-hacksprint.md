@@ -7,10 +7,10 @@ start: 2026-12-19T14:00:00+08:00
 end: 2026-12-19T18:00:00+08:00
 format: offline
 venue:
-  name: "NUS"
+  name: ""
   address: ""
   area: West
-  tba: false
+  tba: true
 organizer:
   name: "AI Builders × Daytona"
 event_type: hackathon
@@ -36,9 +36,9 @@ partners:
     role: sponsor
   - name: "NUS Product Club"
     role: community
-unverified: ["venue"]
+unverified: []
 source_url: https://luma.com/daytonasgdec
-verified_at: 2026-11-27
+verified_at: 2026-11-30
 ---
 
 ## 简介
