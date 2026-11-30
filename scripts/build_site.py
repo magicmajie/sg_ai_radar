@@ -26,6 +26,9 @@ SGT = dt.timezone(dt.timedelta(hours=8))
 SITE_NAME = "Singapore AI Radar"
 SITE_TAGLINE = "新加坡 AI 活动指南"
 REPO_URL = "https://github.com/magicmajie/sg_ai_radar"
+# Cloudflare Web Analytics for radar.aiyosg.com. This token is public by design:
+# it only identifies the site in the page source and cannot read any data.
+ANALYTICS_TOKEN = "672f4467f0704283a3d4fc56a128d695"
 
 WEEKDAYS = "一二三四五六日"
 CATEGORY = {"tech": "技术与开发", "community": "创业与社群"}
@@ -367,6 +370,7 @@ def page(title: str, body: str, depth: int, desc: str = "", today: dt.date | Non
   </div>
 </footer>
 <script src="{base}assets/app.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "{ANALYTICS_TOKEN}"}}'></script>
 </body>
 </html>
 """
