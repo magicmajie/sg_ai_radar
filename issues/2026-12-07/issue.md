@@ -1,6 +1,6 @@
 ---
 id: 2026-12-07
-status: draft
+status: published
 publish_date: 2026-12-07
 period_start: 2026-12-07
 period_end: 2026-12-20
