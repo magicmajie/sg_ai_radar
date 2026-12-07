@@ -19,14 +19,14 @@ topics: ["llm","agents"]
 labels: ["推理","LLM"]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/o3kfon43
   platform: luma
   requires_approval: true
   note: "需报名并通过审核"
-unverified: ["language","start","end","price"]
+unverified: [language]
 source_url: https://luma.com/o3kfon43
 verified_at: 2026-12-07
 ---

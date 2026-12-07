@@ -19,13 +19,14 @@ topics: ["agents"]
 labels: ["Agent","实操"]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/1aickzxg
   platform: luma
   note: "可加入候补"
-unverified: ["language","start","end","price","registration"]
+  requires_approval: true
+unverified: [language, registration]
 source_url: https://luma.com/1aickzxg
 verified_at: 2026-12-07
 ---

@@ -19,13 +19,13 @@ topics: ["ai-coding","data"]
 labels: ["AI 编程","黑客松"]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/supabase-builder-day-singapore
   platform: luma
   note: "可加入候补"
-unverified: ["language","start","end","price","registration"]
+unverified: [language, registration]
 source_url: https://luma.com/supabase-builder-day-singapore
 verified_at: 2026-12-07
 ---

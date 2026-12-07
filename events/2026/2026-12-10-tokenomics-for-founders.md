@@ -18,14 +18,14 @@ topics: ["ai-startup","llm"]
 labels: ["成本","创业"]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/eh4szyjj
   platform: luma
   requires_approval: true
   note: "需报名并通过审核"
-unverified: ["language","start","end","price"]
+unverified: [language]
 source_url: https://luma.com/eh4szyjj
 verified_at: 2026-12-07
 ---
