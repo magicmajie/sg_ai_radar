@@ -12,7 +12,14 @@ venue:
   address: "16 College Avenue West, Singapore 138527"
   tba: false
 organizer:
-  name: "NUS Law TRAIL × Columbia Law School × University of Oxford × University of Pennsylvania × Pontificia Universidad Católica de Chile × University of Toronto × Tsinghua University Center for Intellectual Property"
+  name: "NUS Law TRAIL"
+partners:
+  - {name: "Columbia Law School", role: community}
+  - {name: "University of Oxford", role: community}
+  - {name: "University of Pennsylvania", role: community}
+  - {name: "Pontificia Universidad Católica de Chile", role: community}
+  - {name: "University of Toronto", role: community}
+  - {name: "Tsinghua University Center for Intellectual Property", role: community}
 event_type: conference
 topics: ["ai-policy","ai-business"]
 labels: ["AI 治理","法律"]
