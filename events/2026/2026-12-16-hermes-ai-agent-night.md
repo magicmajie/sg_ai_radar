@@ -1,6 +1,7 @@
 ---
 id: 2026-12-16-hermes-ai-agent-night
 title: "Hermes AI Agent Night - OpenBuilder & Amazon Web Services"
+display_title: "Hermes AI Agent Night"
 category: tech
 status: open
 start: 2026-12-16T18:00:00+08:00
@@ -31,7 +32,7 @@ card:
   highlights: "现场 Demo、架构讲解与讨论"
 unverified: []
 source_url: https://luma.com/3ytnlt4r
-verified_at: 2026-11-30
+verified_at: 2026-12-07
 ---
 
 ## 简介
