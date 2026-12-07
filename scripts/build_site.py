@@ -242,7 +242,8 @@ class Event:
         return " · ".join(parts) or "可报名"
 
 
-def load_events() -> list[Event]:
+def load_events(include_unconfirmed: bool = False) -> list[Event]:
+    """Events with `start` in `unverified` wait for check_events.py and are left out."""
     events, seen = [], set()
     for path in sorted((ROOT / "events").rglob("*.md")):
         try:
@@ -267,6 +268,9 @@ def load_events() -> list[Event]:
         ev = Event(path, fm, body)
         if not ev.start:
             warn(path, "start 不是合法时间，已跳过")
+            continue
+        if "start" in (fm.get("unverified") or []) and not include_unconfirmed:
+            warn(path, "start 尚未核实，暂不显示（等待自动核实）")
             continue
         if not str(ev.organizer.get("name") or "").strip():
             warn(path, "organizer.name 为空（必填）")

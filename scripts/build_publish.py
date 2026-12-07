@@ -57,6 +57,9 @@ def evaluate(folder) -> dict:
     fm, body = site.split_front_matter((folder / "issue.md").read_text(encoding="utf-8"))
     by_id = {e.id: e for e in site.load_events()}
     errors: list[str] = []
+    for e in site.load_events(include_unconfirmed=True):
+        if e.id in [str(i) for i in fm.get("events") or []] and "start" in (e.fm.get("unverified") or []):
+            errors.append(f"开始时间还没核实：{e.id}")
 
     ids = [str(i) for i in fm.get("events") or []]
     if not ids:
