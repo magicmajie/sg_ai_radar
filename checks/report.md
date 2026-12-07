@@ -10,7 +10,4 @@
 
 ## 即将举行的活动
 
-需要处理的问题：
-- `2026-12-16-hermes-ai-agent-night`：标题超过 40 个字符，需要填 display_title
-- `2026-12-19-daytona-hacksprint`：标题超过 40 个字符，需要填 display_title
-- `2026-12-22-div0-aisq-workshop`：标题超过 40 个字符，需要填 display_title
+没有需要处理的问题。
