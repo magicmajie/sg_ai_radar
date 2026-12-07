@@ -1,10 +1,11 @@
 name: Check data and publish issue
 
 # After ChatGPT pushes events or an issue: verify upcoming events on their official
-# pages and fix what is wrong, put the latest issue on the website when its data
-# passes, build the Xiaohongshu package when its images are in, and write
-# checks/report.md. Pushes made here use GITHUB_TOKEN, which does not trigger
-# workflows, so the site deploy is started explicitly.
+# pages and fix what is wrong, render the latest issue's images from the fixed
+# data, put the latest issue on the website when its data passes, build the
+# Xiaohongshu package, and write checks/report.md. Pushes made here use
+# GITHUB_TOKEN, which does not trigger workflows, so the site deploy is started
+# explicitly.
 
 on:
   push:
@@ -40,13 +41,37 @@ jobs:
       - run: pip install pyyaml==6.0.2
       - name: Verify upcoming events
         run: python scripts/check_events.py --fix --json "$RUNNER_TEMP/events.json"
+      # Images are rendered from the data as fixed above, and only when the page
+      # data of the latest issue (or the renderer) has changed since the last run.
+      - name: Check whether the latest issue's images are up to date
+        id: images
+        run: python scripts/render_images.py --check
+      - name: Install Chromium and Chinese fonts
+        if: steps.images.outputs.render == 'true'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q fonts-noto-cjk
+          pip install playwright==1.49.1
+          python -m playwright install --with-deps chromium
+      - name: Render the latest issue's images
+        if: steps.images.outputs.render == 'true'
+        # A layout problem keeps the previous images and is listed in checks/report.md.
+        continue-on-error: true
+        run: |
+          if ! python scripts/render_images.py 2> "$RUNNER_TEMP/render.err"; then
+            cp "$RUNNER_TEMP/render.err" "$RUNNER_TEMP/render.log"
+          fi
+          cat "$RUNNER_TEMP/render.err" >&2
+          test ! -s "$RUNNER_TEMP/render.log"
       - name: Publish latest issue and write report
-        run: python scripts/auto_issue.py --events-json "$RUNNER_TEMP/events.json"
+        run: >-
+          python scripts/auto_issue.py --events-json "$RUNNER_TEMP/events.json"
+          --render-log "$RUNNER_TEMP/render.log"
       - name: Commit changes and redeploy the site
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add events issues checks
+          git add -A events issues checks
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0

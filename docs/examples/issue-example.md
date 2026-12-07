@@ -25,16 +25,27 @@ featured:
   - 2026-12-07-ai-salon-year-end
   - 2026-12-01-ai-power-users-year-end-party
   - 2026-12-02-devin-community-meetup
-images:
-  - 01-cover.png
-  - 02-overview.png
-  - 03-list-tech.png
-  - 04-list-community.png
-  - 05-featured-2026-12-08-ai-robotics-demo-night.png
-  - 06-featured-2026-12-07-ai-salon-year-end.png
-  - 07-featured-2026-12-01-ai-power-users-year-end-party.png
-  - 08-featured-2026-12-02-devin-community-meetup.png
-  - 09-focus.png
+image_text:
+  cover:
+    - Agent 与 AI 编程实践
+    - 机器人与物理 AI
+    - 年终社区聚会
+  overview_tech:
+    - Agent 工程与评测
+    - AI 编程黑客松
+    - 机器人 Demo
+  overview_community:
+    - 年终社区聚会
+    - 创业者交流
+  focus_directions:
+    - Agent
+    - AI 编程
+    - 机器人
+  focus_tips:
+    - 部分活动需要主办方审核
+    - 动手活动建议携带电脑
+    - 出发前确认活动时间及地址
+images: []   # 自动生成图片后由程序改写，不要手动改
 ---
 
 ## 小红书正文

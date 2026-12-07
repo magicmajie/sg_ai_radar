@@ -34,6 +34,8 @@ def latest_issue(today: dt.date) -> Path | None:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--events-json", type=Path, help="check_events.py --json 的输出")
+    parser.add_argument("--render-log", type=Path,
+                        help="render_images.py 失败时的错误输出（成功时文件为空或不存在）")
     args = parser.parse_args()
     today = dt.datetime.now(site.SGT).date()
     events = {"fixed": [], "problems": []}
@@ -53,6 +55,13 @@ def main() -> int:
     else:
         issue_path = folder / "issue.md"
         result = publish.evaluate(folder)
+        if args.render_log and args.render_log.exists():
+            lines = args.render_log.read_text(encoding="utf-8").splitlines()
+            failed = [ln.strip().removeprefix("- ") for ln in lines
+                      if ln.strip() and not ln.startswith("::warning")]
+            if failed:
+                result["image_errors"] = failed + ["（图片保持上一次成功生成的版本）"] \
+                    + result["image_errors"]
         status = result["fm"].get("status")
         if not result["errors"] and status != "published":
             doc = FrontMatter(issue_path.read_text(encoding="utf-8"))

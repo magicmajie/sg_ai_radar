@@ -29,6 +29,37 @@ featured:
   - 2026-12-10-ai-on-the-line
   - 2026-12-16-hermes-ai-agent-night
   - 2026-12-19-daytona-hacksprint
+image_text:
+  cover:
+    - Agent 工程与模型推理
+    - AI 编程与机器人
+    - 创业成本与社群交流
+  overview_tech:
+    - Agent 架构与部署
+    - 本地及生产级推理
+    - AI 编程与黑客松
+    - 机器人基础模型
+  overview_community:
+    - AI 创业与成本
+    - 企业运营与治理
+    - 个人智能体应用
+    - 年末社区交流
+  focus_directions:
+    - Agent 可靠性
+    - 模型推理
+    - AI 编程
+    - 机器人基础模型
+    - Agent 沙箱与云端部署
+  focus_organizers:
+    - Lorong AI
+    - OpenBuilder × Amazon Web Services
+    - AI Builders × Daytona
+    - Claude SG Community
+  focus_tips:
+    - 部分活动需要主办方审核
+    - 候补不代表报名成功
+    - 动手活动建议携带电脑
+    - 出发前确认活动时间及地址
 images:
   - 01-cover.png
   - 02-overview.png
