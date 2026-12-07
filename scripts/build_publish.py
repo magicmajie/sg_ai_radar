@@ -51,34 +51,41 @@ def group_line(ev) -> str:
     return "｜".join(p for p in parts if p)
 
 
-def main() -> int:
-    if len(sys.argv) != 2 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", sys.argv[1]):
-        print(__doc__)
-        return 2
-    folder = site.ROOT / "issues" / sys.argv[1]
+def evaluate(folder) -> dict:
+    """Check one issue. Data problems and image problems are kept apart, so the
+    website can show an issue before its images arrive."""
     fm, body = site.split_front_matter((folder / "issue.md").read_text(encoding="utf-8"))
     by_id = {e.id: e for e in site.load_events()}
     errors: list[str] = []
 
     ids = [str(i) for i in fm.get("events") or []]
+    if not ids:
+        errors.append("events 为空")
     errors += [f"活动文件不存在：{i}" for i in ids if i not in by_id]
     errors += [f"精选活动不在本期列表中：{i}" for i in fm.get("featured") or [] if i not in ids]
     events = sorted((by_id[i] for i in ids if i in by_id), key=lambda e: (e.start, e.id))
     start, end = site.to_date(fm.get("period_start")), site.to_date(fm.get("period_end"))
+    if not start or not end:
+        errors.append("period_start 或 period_end 缺失")
     for e in events:
-        if not start <= e.start.date() <= end:
+        if start and end and not start <= e.start.date() <= end:
             errors.append(f"活动日期不在本期范围内：{e.id}")
         if e.status in ("cancelled", "postponed"):
             errors.append(f"活动已取消或延期：{e.id}")
+        if len(e.title) > 40 and e.display_title == e.title:
+            errors.append(f"标题超过 40 个字符，需要填 display_title：{e.id}")
 
+    image_errors: list[str] = []
     images = [str(i) for i in fm.get("images") or []]
     img_dir = folder / "images"
     on_disk = sorted(p.name for p in img_dir.glob("*.png")) if img_dir.is_dir() else []
-    if images != on_disk:
-        errors.append(f"images 列表与文件夹不一致：{sorted(set(images) ^ set(on_disk)) or '顺序不同'}")
+    if not on_disk:
+        image_errors.append("还没有图片")
+    elif images != on_disk:
+        image_errors.append(f"images 列表与文件夹不一致：{sorted(set(images) ^ set(on_disk)) or '顺序不同'}")
     for name in on_disk:
         if png_size(img_dir / name) != SIZE:
-            errors.append(f"图片尺寸不是 1080×1440：{name}")
+            image_errors.append(f"图片尺寸不是 1080×1440：{name}")
 
     sections = {}
     for m in re.finditer(r"^## +(.+?)\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M):
@@ -102,19 +109,40 @@ def main() -> int:
         errors.append("小红书正文里不能放链接")
     if len(re.findall(r"https?://", texts["群消息"])) != 1:
         errors.append("群消息里应该只有一个网址")
+    return {"fm": fm, "errors": errors, "image_errors": image_errors, "events": events,
+            "images": on_disk, "files": {"xhs-title.txt": title,
+                                         "xhs-body.txt": texts["小红书正文"],
+                                         "group-message.txt": texts["群消息"]}}
 
+
+def write_package(folder, result) -> bool:
+    """Write the package; return True when a file changed."""
+    out = folder / "publish"
+    out.mkdir(exist_ok=True)
+    changed = False
+    for name, text in result["files"].items():
+        path = out / name
+        if not path.exists() or path.read_text(encoding="utf-8") != text + "\n":
+            path.write_text(text + "\n", encoding="utf-8")
+            changed = True
+    return changed
+
+
+def main() -> int:
+    if len(sys.argv) != 2 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", sys.argv[1]):
+        print(__doc__)
+        return 2
+    folder = site.ROOT / "issues" / sys.argv[1]
+    result = evaluate(folder)
+    errors = result["errors"] + result["image_errors"]
     if errors:
         print("检查未通过，没有生成素材包：")
         for e in errors:
             print(f"  - {e}")
         return 1
-    out = folder / "publish"
-    out.mkdir(exist_ok=True)
-    for name, text in (("xhs-title.txt", title), ("xhs-body.txt", texts["小红书正文"]),
-                       ("group-message.txt", texts["群消息"])):
-        (out / name).write_text(text + "\n", encoding="utf-8")
-    print(f"已生成 {out.relative_to(site.ROOT)}：{len(events)} 场活动，{len(on_disk)} 张图片，"
-          f"正文 {len(texts['小红书正文'])} 字")
+    write_package(folder, result)
+    print(f"已生成 {(folder / 'publish').relative_to(site.ROOT)}：{len(result['events'])} 场活动，"
+          f"{len(result['images'])} 张图片，正文 {len(result['files']['xhs-body.txt'])} 字")
     return 0
 
 

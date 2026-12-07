@@ -1,0 +1,70 @@
+name: Check data and publish issue
+
+# After ChatGPT pushes events or an issue: verify upcoming events on their official
+# pages and fix what is wrong, put the latest issue on the website when its data
+# passes, build the Xiaohongshu package when its images are in, and write
+# checks/report.md. Pushes made here use GITHUB_TOKEN, which does not trigger
+# workflows, so the site deploy is started explicitly.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "events/**"
+      - "issues/**"
+      - "scripts/**"
+      - ".github/workflows/check.yml"
+  schedule:
+    # 07:00 Singapore time every day, to catch changes on the official pages
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: check-data
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml==6.0.2
+      - name: Verify upcoming events
+        run: python scripts/check_events.py --fix --json "$RUNNER_TEMP/events.json"
+      - name: Publish latest issue and write report
+        run: python scripts/auto_issue.py --events-json "$RUNNER_TEMP/events.json"
+      - name: Commit changes and redeploy the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add events issues checks
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          {
+            echo "auto: verify events and update issue"
+            echo
+            git diff --cached --stat
+          } > "$RUNNER_TEMP/msg.txt"
+          git commit -q -F "$RUNNER_TEMP/msg.txt"
+          for i in 1 2 3; do
+            if git push -q origin HEAD:main; then
+              gh workflow run pages.yml --ref main
+              exit 0
+            fi
+            git pull -q --rebase origin main
+          done
+          echo "Push failed after 3 tries." >&2
+          exit 1
