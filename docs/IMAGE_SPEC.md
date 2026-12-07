@@ -209,7 +209,8 @@
 
 - `scripts/render_images.py` 用 HTML/CSS 排版，headless Chromium（Playwright）截图成 PNG，字体 Noto Sans CJK SC。
 - 运行时机：GitHub Actions（`.github/workflows/check.yml`）在每次推送和每天早上，**先**用 `check_events.py` 按官方页面修正活动数据，**再**生成最新一期的图片，然后才上线和生成素材包。所以图片总是和网站一致。
-- 只重新生成**最新一期**，而且只在页面数据（或生成程序）变化时才重新生成；`images/.render-hash` 记录上次生成时的数据和图片哈希。有人手动替换了 PNG，也会被重新生成覆盖。
+- 只生成**最新一期**，而且只在页面数据（或生成程序）变化时才重新生成；`images/.render-hash` 记录上次生成时的数据和图片哈希。
+- **已发布的图片不覆盖**：过了发布日期（`publish_date`）后不再改动；`images/` 里已有不是程序生成的图片（或生成后被人改过）时也不覆盖。自动生成从 2026-12-14 期开始，2026-12-07 期保留 ChatGPT 提交的图片。
 - 生成后自动把 `issue.md` 的 `images` 改成实际文件名，并删除不再需要的 PNG。
 - 事实性文字（日期、星期、时间、组织方、地点、费用、报名状态、活动数量、日期范围）全部由程序从数据读取或计算；概括文字来自 `image_text` 和 `card.*`。
 - 排版规则：标题用 `display_title`（没有则 `title`）；英文只在空格处换行；报名状态标签放在卡片右栏内；`unverified` 字段显示灰色“待核实”。
@@ -218,7 +219,8 @@
 本地生成（需要 `pip install playwright pyyaml && python -m playwright install chromium`，以及 Noto Sans CJK SC 字体，或用 `RADAR_FONT_DIR` 指向放有 `NotoSansCJKsc-{Regular,Medium,Bold}.otf` 的文件夹）：
 
 ```
-python3 scripts/render_images.py 2026-12-07 --force
+# 生成到任意文件夹对比，不改动仓库里的期刊
+python3 scripts/render_images.py 2026-12-07 --out /tmp/radar-images
 ```
 
 ---

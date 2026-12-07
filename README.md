@@ -18,7 +18,7 @@
 | `scripts/fetch_analytics.py` | 按天拉取网站访问量（Cloudflare Web Analytics），需要本机的配置和令牌，结果存在不进仓库的 `analytics/`：`python3 scripts/fetch_analytics.py` | Claude |
 | `.github/workflows/` | `pages.yml`：构建和部署网站（推送后、每天 00:05 新加坡时间）；`check.yml`：推送后和每天 07:00 核实活动、生成最新一期图片、上线最新一期、生成素材包和检查报告 | Claude |
 | `scripts/check_events.py` | 读取 Luma、Meetup、Eventbrite 官方页面，核实并修正即将举行的活动（时间、费用、报名状态、是否需审核） | Claude |
-| `scripts/render_images.py` | 按修正后的数据生成最新一期的小红书图片（HTML/CSS + Chromium），数据变化时才重新生成：`python3 scripts/render_images.py 2026-12-07 --force` | Claude |
+| `scripts/render_images.py` | 按修正后的数据生成最新一期的小红书图片（HTML/CSS + Chromium），数据变化时才重新生成，过了发布日期或已有非程序生成的图片时不覆盖；本地对比：`python3 scripts/render_images.py 2026-12-07 --out /tmp/radar-images` | Claude |
 | `scripts/auto_issue.py` | 最新一期数据检查通过后自动在网站上线；图片齐全时生成素材包；写 `checks/report.md` | Claude |
 | `checks/report.md` | 自动检查报告：当前还需要处理的问题（自动生成，不要手动改） | 自动 |
 | `scripts/build_publish.py` | 检查一期的数据和图片，生成发布素材包：`python3 scripts/build_publish.py 2026-11-30` | Claude |

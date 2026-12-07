@@ -8,7 +8,8 @@ Usage:
            (the newest issues/<date>/ whose date is not in the future)
   --check  only say whether the images are out of date (no browser needed);
            in GitHub Actions also writes `render=true|false` to $GITHUB_OUTPUT
-  --force  render even when the data has not changed
+  --force  render even when the data has not changed (the guard below still applies)
+  --out D  render into folder D only; the issue, its images and issue.md are untouched
 
 Every fact on the images (dates, weekdays, times, organizers, venues, prices,
 registration status, counts) comes from events/ and issue.md; the short Chinese
@@ -17,8 +18,12 @@ back to text derived from the data. Pages are HTML/CSS rendered by headless
 Chromium (Playwright). The result is written to issues/<date>/images/, the
 `images` list in issue.md is rewritten to match, and PNGs no longer in the list
 are removed. images/.render-hash records a hash of the page data and of each
-PNG, so the images are only re-rendered when the data or this script changes,
-or when someone replaced, added or removed a PNG by hand.
+PNG, so the images are only re-rendered when the data or this script changes.
+
+Guard: an issue's images are never touched after its publish date, and never
+when images/ already holds PNGs this script did not write (or that were changed
+after it wrote them) -- those were posted or fixed by a person.
+Use --out DIR to render anywhere else, e.g. to compare, without that guard.
 
 Fonts: Noto Sans CJK SC / Noto Sans SC must be installed (Actions installs
 fonts-noto-cjk), or set RADAR_FONT_DIR to a folder holding
@@ -502,7 +507,7 @@ def plan_pages(model: dict, measure) -> list[tuple[str, object]]:
     return pages
 
 
-def render(folder: Path, model: dict) -> list[str]:
+def render(folder: Path, model: dict, dest: Path | None = None) -> list[str]:
     from playwright.sync_api import sync_playwright
 
     problems, names = [], []
@@ -538,8 +543,8 @@ def render(folder: Path, model: dict) -> list[str]:
             # Keep the previous images; the report tells ChatGPT what to fix.
             print("图片生成失败，排版检查未通过：", *problems, sep="\n- ", file=sys.stderr)
             raise SystemExit(1)
-        dest = folder / "images"
-        dest.mkdir(exist_ok=True)
+        dest = dest or folder / "images"
+        dest.mkdir(parents=True, exist_ok=True)
         for old in dest.glob("*.png"):
             if old.name not in names:
                 old.unlink()
@@ -552,52 +557,79 @@ def file_hash(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def stamp_matches(stamp: Path, digest: str) -> bool:
-    """True when the images were rendered from this data and nobody has changed,
-    added or removed a PNG since."""
-    if not stamp.exists():
-        return False
-    first, *files = stamp.read_text().splitlines()
-    if first.strip() != digest:
-        return False
-    recorded = dict(reversed(line.split("  ", 1)) for line in files if "  " in line)
-    on_disk = {p.name: p for p in stamp.parent.glob("*.png")}
-    return set(recorded) == set(on_disk) and all(
-        file_hash(on_disk[n]) == h for n, h in recorded.items())
+def stamp(path: Path) -> tuple[str, dict[str, str]] | None:
+    """(data hash, {png name: png hash}) recorded at the last render, or None."""
+    if not path.exists():
+        return None
+    first, *files = path.read_text().splitlines()
+    return first.strip(), dict(reversed(ln.split("  ", 1)) for ln in files if "  " in ln)
+
+
+def frozen(folder: Path, today: dt.date) -> str:
+    """Why this issue's images must not be touched, or "" when they may be.
+
+    Images are only (re)generated up to and including the publish date, and only
+    when images/ is empty or holds exactly the PNGs this script wrote last time.
+    PNGs from anyone else (e.g. ChatGPT before v2.0, or a hand fix) are kept."""
+    fm, _ = site.split_front_matter((folder / "issue.md").read_text(encoding="utf-8"))
+    publish = site.to_date(fm.get("publish_date")) or site.to_date(folder.name)
+    if publish and publish < today:
+        return f"发布日期 {publish} 已过，图片不再改动"
+    on_disk = {p.name: p for p in (folder / "images").glob("*.png")}
+    if not on_disk:
+        return ""
+    rec = stamp(folder / "images" / HASH_FILE)
+    if rec is None or set(rec[1]) != set(on_disk) or any(
+            file_hash(on_disk[n]) != h for n, h in rec[1].items()):
+        return "images/ 里已有不是本程序生成（或生成后被改过）的图片，不覆盖"
+    return ""
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("date", nargs="?")
     parser.add_argument("--check", action="store_true")
-    parser.add_argument("--force", action="store_true")
+    parser.add_argument("--force", action="store_true",
+                        help="render even when the data has not changed (the guard still applies)")
+    parser.add_argument("--out", type=Path,
+                        help="write the PNGs to this folder instead, touching nothing in the issue")
     args = parser.parse_args()
+    today = dt.datetime.now(site.SGT).date()
     if args.date:
         folder = site.ROOT / "issues" / args.date
         if not (folder / "issue.md").exists():
             print(f"没有 issues/{args.date}/issue.md", file=sys.stderr)
             return 2
     else:
-        folder = latest_issue(dt.datetime.now(site.SGT).date())
+        folder = latest_issue(today)
         if folder is None:
             print("还没有期刊。")
             return 0
     model = build_model(folder)
+    if args.out:
+        names = render(folder, model, args.out)
+        print(f"{folder.name}: rendered {len(names)} images into {args.out}")
+        return 0
+    reason = frozen(folder, today)
     digest = model_hash(model)
-    hash_path = folder / "images" / HASH_FILE
-    up_to_date = not args.force and stamp_matches(hash_path, digest)
+    rec = stamp(folder / "images" / HASH_FILE)
+    up_to_date = bool(reason) or (not args.force and rec is not None and rec[0] == digest)
     if args.check:
-        print(f"{folder.name}: images {'up to date' if up_to_date else 'need rendering'}")
+        state = f"kept ({reason})" if reason else "up to date" if up_to_date else "need rendering"
+        print(f"{folder.name}: images {state}")
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                 f.write(f"render={'false' if up_to_date else 'true'}\n")
+        return 0
+    if reason:
+        print(f"{folder.name}: {reason}")
         return 0
     if up_to_date:
         print(f"{folder.name}: images up to date")
         return 0
     names = render(folder, model)
     write_images_list(folder / "issue.md", names)
-    hash_path.write_text(digest + "\n" + "".join(
+    (folder / "images" / HASH_FILE).write_text(digest + "\n" + "".join(
         f"{file_hash(folder / 'images' / n)}  {n}\n" for n in names))
     print(f"{folder.name}: rendered {len(names)} images")
     for n in names:
