@@ -5,6 +5,7 @@ display_title: "Physical AI Hackathon"
 category: tech
 status: open
 start: 2026-12-20T09:00:00+08:00
+end: 2026-12-20T19:00:00+08:00
 format: offline
 venue:
   name: "Lorong AI @ One-North"
@@ -18,14 +19,14 @@ topics: ["robotics","agents"]
 labels: ["机器人","黑客松"]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/8lkh4gy4
   platform: luma
   requires_approval: true
   note: "需报名并通过审核"
-unverified: [start, price, language]
+unverified: [language]
 source_url: https://luma.com/8lkh4gy4
 verified_at: 2026-12-07
 ---

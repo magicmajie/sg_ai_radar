@@ -4,6 +4,7 @@ title: "Muse SG Meetup #3 Edition"
 category: community
 status: open
 start: 2026-12-14T18:00:00+08:00
+end: 2026-12-14T21:00:00+08:00
 format: offline
 venue:
   name: ""
@@ -16,14 +17,14 @@ topics: ["agents","ai-business"]
 labels: ["个人Agent","交流"]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/sdkdm5kb
   platform: luma
   requires_approval: true
   note: "需报名并通过审核"
-unverified: [start, price, language]
+unverified: [language]
 source_url: https://luma.com/sdkdm5kb
 verified_at: 2026-12-07
 ---
