@@ -1,0 +1,22 @@
+新加坡12月7日至20日AI活动整理，共18场。
+
+12.07（一）AI Salon Singapore — Year-End Party｜One-North｜免费
+12.08（二）Beyond the Weights: Reliable Agents｜One-North｜免费
+12.09（三）Local & Production-Scale LLM Inference｜One-North｜免费
+12.09（三）Claude Code Setup & 101 Workshop｜East｜免费
+12.10（四）AI Governance and Liability｜SGD 327；合作机构、学者及学生 SGD 109
+12.10（四）Tokenomics for Founders｜免费
+12.10（四）AI On The Line｜Central｜SGD 40.91
+12.10（四）Supabase Builder Day × Codex｜One-North｜免费｜候补
+12.10（四）Ship It | Replit × TPF｜免费
+12.11（五）Building on Robotic Foundation Models｜One-North｜免费｜候补
+12.11（五）Women who AI: Show & Tell｜Central｜SGD 20；双人票 SGD 36｜候补
+12.12（六）Claude AI for Work and Business｜线上｜SGD 40
+12.12（六）AI Networking Event｜Central｜待核实
+12.14（一）Muse SG Meetup #3 Edition｜免费
+12.16（三）Hermes AI Agent Night｜CBD｜免费
+12.18（五）Vibe Coders Christmas Jam: feat. Base44｜免费
+12.19（六）Daytona HackSprint Singapore｜West｜免费
+12.20（日）Physical AI Hackathon｜One-North｜免费
+
+活动详情及报名入口：https://radar.aiyosg.com/

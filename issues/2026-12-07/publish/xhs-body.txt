@@ -1,0 +1,24 @@
+整理了新加坡12月7日至20日的AI活动，共18场，按日期排列：
+
+12.07（一）AI Salon Singapore — Year-End Party
+12.08（二）Beyond the Weights: Reliable Agents
+12.09（三）Local & Production-Scale LLM Inference
+12.09（三）Claude Code Setup & 101 Workshop
+12.10（四）AI Governance and Liability
+12.10（四）Tokenomics for Founders
+12.10（四）AI On The Line
+12.10（四）Supabase Builder Day × Codex
+12.10（四）Ship It | Replit × TPF
+12.11（五）Building on Robotic Foundation Models
+12.11（五）Women who AI: Show & Tell
+12.12（六）Claude AI for Work and Business
+12.12（六）AI Networking Event
+12.14（一）Muse SG Meetup #3 Edition
+12.16（三）Hermes AI Agent Night
+12.18（五）Vibe Coders Christmas Jam: feat. Base44
+12.19（六）Daytona HackSprint Singapore
+12.20（日）Physical AI Hackathon
+
+本期技术主题包括 Agent 工程、模型推理、AI 编程与机器人；也有创业成本、企业应用和年终社区交流活动。组织方、地点、费用和报名方式见图。部分信息待核实，报名状态可能变化，以活动页面为准。
+
+#新加坡 #新加坡AI活动 #人工智能 #AI #新加坡生活
