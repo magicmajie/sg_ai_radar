@@ -18,14 +18,14 @@ topics: ["ai-coding","ai-product"]
 labels: ["AI 编程","实操"]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/akixdcic
   platform: luma
   requires_approval: true
   note: "需报名并通过审核"
-unverified: ["language","price"]
+unverified: [language]
 source_url: https://luma.com/akixdcic
 verified_at: 2026-12-07
 ---

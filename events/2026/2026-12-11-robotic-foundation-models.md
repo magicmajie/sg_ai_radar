@@ -18,13 +18,14 @@ topics: ["robotics","ml"]
 labels: ["机器人","模型"]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/crij0haa
   platform: luma
   note: "可加入候补"
-unverified: ["language","start","end","price","registration"]
+  requires_approval: true
+unverified: [language, registration]
 source_url: https://luma.com/crij0haa
 verified_at: 2026-12-07
 ---
