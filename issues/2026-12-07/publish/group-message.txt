@@ -1,9 +1,9 @@
 新加坡12月7日至20日AI活动整理，共18场。
 
 12.07（一）AI Salon Singapore — Year-End Party｜One-North｜免费
-12.08（二）Beyond the Weights: Reliable Agents｜One-North｜免费
+12.08（二）Beyond the Weights: Reliable Agents｜One-North｜免费｜候补
 12.09（三）Local & Production-Scale LLM Inference｜One-North｜免费
-12.09（三）Claude Code Setup & 101 Workshop｜East｜免费
+12.09（三）Claude Code Setup & 101 Workshop｜East｜免费｜候补
 12.10（四）AI Governance and Liability｜SGD 327；合作机构、学者及学生 SGD 109
 12.10（四）Tokenomics for Founders｜免费
 12.10（四）AI On The Line｜Central｜SGD 40.91

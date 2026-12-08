@@ -3,7 +3,7 @@ id: 2026-12-08-reliable-agents
 title: "Beyond the Weights: Engineering Reliable Agents"
 display_title: "Beyond the Weights: Reliable Agents"
 category: tech
-status: open
+status: waitlist
 start: 2026-12-08T15:00:00+08:00
 end: 2026-12-08T17:00:00+08:00
 format: offline
@@ -28,7 +28,7 @@ registration:
   requires_approval: true
 unverified: [language, registration]
 source_url: https://luma.com/1aickzxg
-verified_at: 2026-12-07
+verified_at: 2026-12-08
 ---
 
 ## 简介
