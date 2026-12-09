@@ -3,7 +3,7 @@ id: 2026-12-22-div0-aisq-workshop
 title: "{div0-AISQ} Workshop — the builders’ Christmas special"
 display_title: "Div0 AISQ — Christmas Workshop"
 category: tech
-status: open
+status: waitlist
 start: 2026-12-22T18:30:00+08:00
 end: 2026-12-22T21:30:00+08:00
 format: offline
@@ -31,7 +31,7 @@ card:
   highlights: "动手练习与技术交流"
 unverified: ["language"]
 source_url: https://luma.com/qb8i6riw
-verified_at: 2026-12-07
+verified_at: 2026-12-09
 ---
 
 ## 简介
