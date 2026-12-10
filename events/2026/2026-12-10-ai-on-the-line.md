@@ -3,7 +3,7 @@ id: 2026-12-10-ai-on-the-line
 title: "AI On The Line: Transforming Operations with AI"
 display_title: "AI On The Line"
 category: community
-status: open
+status: full
 start: 2026-12-10T18:00:00+08:00
 end: 2026-12-10T21:30:00+08:00
 format: offline
@@ -31,7 +31,7 @@ card:
   highlights: "案例分享与行业交流"
 unverified: ["language"]
 source_url: https://www.eventbrite.sg/e/ai-on-the-line-transforming-operations-with-ai-tickets-2004989572785
-verified_at: 2026-11-30
+verified_at: 2026-12-10
 ---
 
 ## 简介
