@@ -2,7 +2,7 @@
 id: 2026-12-18-vibe-coders-christmas-jam
 title: "Vibe Coders Christmas Jam: feat. Base44"
 category: tech
-status: open
+status: waitlist
 start: 2026-12-18T19:00:00+08:00
 end: 2026-12-18T22:00:00+08:00
 format: offline
@@ -30,7 +30,7 @@ card:
   highlights: "限时动手开发与现场 Demo"
 unverified: []
 source_url: https://luma.com/xmasbase44
-verified_at: 2026-11-30
+verified_at: 2026-12-12
 ---
 
 ## 简介

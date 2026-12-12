@@ -2,7 +2,7 @@
 id: 2026-12-14-muse-sg-meetup
 title: "Muse SG Meetup #3 Edition"
 category: community
-status: open
+status: waitlist
 start: 2026-12-14T18:00:00+08:00
 end: 2026-12-14T21:00:00+08:00
 format: offline
@@ -26,7 +26,7 @@ registration:
   note: "需报名并通过审核"
 unverified: [language]
 source_url: https://luma.com/sdkdm5kb
-verified_at: 2026-12-07
+verified_at: 2026-12-12
 ---
 
 ## 简介
