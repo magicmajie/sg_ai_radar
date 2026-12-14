@@ -2,7 +2,7 @@
 id: 2026-12-14-muse-sg-meetup
 title: "Muse SG Meetup #3 Edition"
 category: community
-status: waitlist
+status: open
 start: 2026-12-14T18:00:00+08:00
 end: 2026-12-14T21:00:00+08:00
 format: offline
