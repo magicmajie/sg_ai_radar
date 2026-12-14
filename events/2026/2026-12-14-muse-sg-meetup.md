@@ -23,10 +23,10 @@ registration:
   url: https://luma.com/sdkdm5kb
   platform: luma
   requires_approval: true
-  note: "需报名并通过审核"
+  note: "可加入候补"
 unverified: [language]
 source_url: https://luma.com/sdkdm5kb
-verified_at: 2026-12-12
+verified_at: 2026-12-14
 ---
 
 ## 简介
@@ -37,4 +37,4 @@ verified_at: 2026-12-12
 适合希望了解相关技术应用并认识本地同行的参与者。
 
 ## 注意事项
-时间待自动核实。
+官方页目前仅接受候补。
