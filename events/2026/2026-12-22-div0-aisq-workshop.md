@@ -31,7 +31,7 @@ card:
   highlights: "动手练习与技术交流"
 unverified: ["language"]
 source_url: https://luma.com/qb8i6riw
-verified_at: 2026-12-09
+verified_at: 2026-12-14
 ---
 
 ## 简介
@@ -41,4 +41,4 @@ AI 安全社区工作坊，关注 Agent 开发和可信工具实践。
 动手练习与技术交流，适合AI 开发者及安全实践者。
 
 ## 注意事项
-报名需审核；另见 https://www.meetup.com/div0_sg/events/317589998/ 。
+目前可加入候补；另见 https://www.meetup.com/div0_sg/events/317589998/ 。
