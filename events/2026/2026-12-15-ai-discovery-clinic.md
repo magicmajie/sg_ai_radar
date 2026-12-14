@@ -1,6 +1,7 @@
 ---
 id: 2026-12-15-ai-discovery-clinic
 title: "AI Discovery Clinic by Singapore AI Association"
+display_title: "AI Discovery Clinic"
 category: community
 status: open
 start: 2026-12-15T14:00:00+08:00
