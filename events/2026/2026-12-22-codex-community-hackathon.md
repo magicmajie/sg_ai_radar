@@ -7,7 +7,7 @@ start: 2026-12-22T10:00:00+08:00
 end: 2026-12-22T19:00:00+08:00
 format: offline
 venue:
-  name: "NTU The Arc, Learning Hub North lecture theatre"
+  name: ""
   address: ""
   area: West
   tba: true
@@ -35,7 +35,7 @@ verified_at: 2026-12-14
 ---
 
 ## 简介
-参与者组队使用 Codex 开发自选项目，傍晚进行成果展示。
+参与者组队使用 Codex 开发自选项目，傍晚进行成果展示。官方正文列出 NTU The Arc，具体地址报名后确认。
 
 ## 推荐理由
 适合开发者、学生及设计师了解相关实践及交流。
