@@ -39,7 +39,7 @@ partners:
     role: community
 unverified: []
 source_url: https://luma.com/daytonasgdec
-verified_at: 2026-12-07
+verified_at: 2026-12-14
 ---
 
 ## 简介
