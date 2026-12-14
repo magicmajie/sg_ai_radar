@@ -2,7 +2,7 @@
 id: 2026-12-15-ai-discovery-clinic
 title: "AI Discovery Clinic by Singapore AI Association"
 category: community
-status: unknown
+status: open
 start: 2026-12-15T14:00:00+08:00
 end: 2026-12-15T18:00:00+08:00
 format: offline
@@ -22,11 +22,12 @@ price:
 registration:
   url: https://luma.com/r7tqc2sp
   platform: luma
+  requires_approval: true
 card:
   audience: "企业经营者及业务负责人"
   theme: "业务流程与 AI 应用"
   highlights: "工作表练习及现场演示"
-unverified: ["language","status"]
+unverified: [language]
 source_url: https://luma.com/r7tqc2sp
 verified_at: 2026-12-14
 ---
