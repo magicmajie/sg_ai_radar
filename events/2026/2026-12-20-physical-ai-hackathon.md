@@ -25,10 +25,11 @@ registration:
   url: https://luma.com/8lkh4gy4
   platform: luma
   requires_approval: true
+  deadline: 2026-12-16
   note: "需报名并通过审核"
 unverified: [language]
 source_url: https://luma.com/8lkh4gy4
-verified_at: 2026-12-07
+verified_at: 2026-12-14
 ---
 
 ## 简介
@@ -39,4 +40,4 @@ verified_at: 2026-12-07
 适合希望了解相关技术应用并认识本地同行的参与者。
 
 ## 注意事项
-时间待自动核实。12月13日报名截止；须四人组队，年满18岁。
+12月16日报名截止；须四人组队，年满18岁。
