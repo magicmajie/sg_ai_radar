@@ -32,7 +32,7 @@ card:
   highlights: "现场 Demo、架构讲解与讨论"
 unverified: []
 source_url: https://luma.com/3ytnlt4r
-verified_at: 2026-12-11
+verified_at: 2026-12-14
 ---
 
 ## 简介
@@ -42,4 +42,4 @@ AWS 与 OpenBuilder 合办，现场演示 Hermes 开源 Agent 框架在 AWS 上�
 适合正在评估 Agent 框架、准备把 Agent 推到生产环境的团队。
 
 ## 注意事项
-报名需审核，地址通过后公布（市中心）。
+目前可加入候补，地址通过后公布。
