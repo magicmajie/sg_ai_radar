@@ -1,6 +1,6 @@
 ---
 id: 2026-12-14
-status: draft
+status: published
 publish_date: 2026-12-14
 period_start: 2026-12-14
 period_end: 2026-12-27
@@ -27,7 +27,16 @@ image_text:
   focus_directions: [Agent 部署, AI 编程, 机器人, Agent 安全]
   focus_organizers: [OpenBuilder, Singapore AI Association, "AI Builders × Daytona"]
   focus_tips: [多场活动需要报名审核, 候补及截止状态以官网为准, 动手活动建议携带电脑]
-images: []
+images:
+  - 01-cover.png
+  - 02-overview.png
+  - 03-list-tech.png
+  - 04-list-community.png
+  - 05-featured-2026-12-15-ai-discovery-clinic.png
+  - 06-featured-2026-12-16-hermes-ai-agent-night.png
+  - 07-featured-2026-12-19-daytona-hacksprint.png
+  - 08-featured-2026-12-22-codex-community-hackathon.png
+  - 09-focus.png
 ---
 
 ## 小红书正文
