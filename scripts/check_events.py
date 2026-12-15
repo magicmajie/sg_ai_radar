@@ -11,7 +11,8 @@ because ChatGPT cannot read Luma's structured data from its sandbox.
 For upcoming events registered on Luma, Meetup or Eventbrite it reads the page's
 structured data and corrects, where the page is clear:
   start / end                    all three platforms
-  status                         sold out -> waitlist or full; reopened -> open;
+  status                         Luma registration_availability: waitlist -> waitlist,
+                                 sold-out -> full (closed is kept); reopened -> open;
                                  cancelled / postponed (Meetup, Eventbrite)
   price.type / price.note        Luma and Eventbrite
   registration.requires_approval Luma
@@ -111,12 +112,18 @@ def read_luma(page: str) -> dict:
         out["price_type"] = "paid"
         if paid and not any(t.get("is_flexible") for t in paid):
             out["price_note"] = money([t["cents"] for t in paid], paid[0].get("currency") or "")
-    sold_out = bool(info.get("is_sold_out") or d.get("sold_out"))
-    if sold_out:
-        waitlist = bool(d.get("waitlist_active") or ev.get("waitlist_enabled"))
-        out["status"] = "waitlist" if waitlist else "full"
-    elif d.get("registration_availability") == "open":
+    # registration_availability is what the page's register button shows:
+    # "open", "waitlist" (joinable) or "sold-out" ("Registration Closed").
+    # waitlist_enabled is only a setting and does not mean the waitlist is open.
+    avail = d.get("registration_availability")
+    if avail == "waitlist" or (avail == "sold-out" and d.get("waitlist_active")):
+        out["status"] = "waitlist"
+    elif avail == "sold-out":
+        out["status"] = "full"
+    elif avail == "open":
         out["status"] = "open"
+    elif avail is None and (info.get("is_sold_out") or d.get("sold_out")):
+        out["status"] = "waitlist" if d.get("waitlist_active") else "full"
     return out
 
 
@@ -263,8 +270,10 @@ def compare(fm: dict, official: dict) -> tuple[list[tuple], list[str]]:
     if status:
         confirmed.append("status")
         old = fm.get("status")
-        # Only reopen an event that the file says is full or on a waitlist.
-        if status != old and (status != "open" or old in ("full", "waitlist", "unknown")):
+        # Only reopen an event that the file says is full or on a waitlist, and
+        # keep a person's "closed" when the page just says no more places.
+        if status != old and (status != "open" or old in ("full", "waitlist", "unknown")) \
+                and not (status == "full" and old == "closed"):
             edits.append(("status", status, None, None, f"报名状态 {old} → {status}"))
     price = fm.get("price") if isinstance(fm.get("price"), dict) else {}
     ptype = official.get("price_type")
