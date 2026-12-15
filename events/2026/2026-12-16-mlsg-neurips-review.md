@@ -24,7 +24,7 @@ registration:
   url: https://www.meetup.com/machine-learning-singapore/events/317767507/
   platform: meetup
   note: "活动页报名"
-unverified: [status, price, language, end]
+unverified: [status, price, language]
 source_url: https://www.meetup.com/machine-learning-singapore/events/317767507/?eventOrigin=find_page%24all&recId=fab294d5-5b54-444e-89cb-2f16a05aeb48&recSource=event-search&searchId=b4442924-4bf6-4e44-a8d9-177f5366be28
 verified_at: 2026-12-15
 ---
