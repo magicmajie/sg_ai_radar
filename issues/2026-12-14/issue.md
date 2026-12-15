@@ -4,7 +4,7 @@ status: published
 publish_date: 2026-12-14
 period_start: 2026-12-14
 period_end: 2026-12-27
-xhs_title: "🇸🇬未来两周9场AI活动"
+xhs_title: "🇸🇬未来两周11场AI活动"
 events:
   - 2026-12-14-muse-sg-meetup
   - 2026-12-15-ai-discovery-clinic
@@ -42,7 +42,7 @@ images:
 ---
 
 ## 小红书正文
-整理了新加坡12月14日至27日的AI活动，共9场。
+整理了新加坡12月14日至27日的AI活动，共11场。
 
 【活动列表】
 
@@ -51,7 +51,7 @@ images:
 #新加坡 #新加坡AI活动 #人工智能 #AI #新加坡生活
 
 ## 群消息
-新加坡12月14日至27日AI活动整理，共9场。
+新加坡12月14日至27日AI活动整理，共11场。
 
 【活动列表】
 
