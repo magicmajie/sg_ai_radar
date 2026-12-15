@@ -33,12 +33,13 @@ images:
   - 01-cover.png
   - 02-overview.png
   - 03-list-tech.png
-  - 04-list-community.png
-  - 05-featured-2026-12-15-ai-discovery-clinic.png
-  - 06-featured-2026-12-16-hermes-ai-agent-night.png
-  - 07-featured-2026-12-19-daytona-hacksprint.png
-  - 08-featured-2026-12-22-codex-community-hackathon.png
-  - 09-focus.png
+  - 04-list-tech-2.png
+  - 05-list-community.png
+  - 06-featured-2026-12-15-ai-discovery-clinic.png
+  - 07-featured-2026-12-16-hermes-ai-agent-night.png
+  - 08-featured-2026-12-19-daytona-hacksprint.png
+  - 09-featured-2026-12-22-codex-community-hackathon.png
+  - 10-focus.png
 ---
 
 ## 小红书正文
