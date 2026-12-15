@@ -10,6 +10,8 @@ Usage:
            in GitHub Actions also writes `render=true|false` to $GITHUB_OUTPUT
   --force  render even when the data has not changed (the guard below still applies)
   --out D  render into folder D only; the issue, its images and issue.md are untouched
+  --allow-past DATE  lift the publish-date guard for issue DATE, when it has not
+           been posted yet (Actions: run check.yml by hand with `rerender`)
 
 Every fact on the images (dates, weekdays, times, organizers, venues, prices,
 registration status, counts) comes from events/ and issue.md; the short Chinese
@@ -565,7 +567,7 @@ def stamp(path: Path) -> tuple[str, dict[str, str]] | None:
     return first.strip(), dict(reversed(ln.split("  ", 1)) for ln in files if "  " in ln)
 
 
-def frozen(folder: Path, today: dt.date) -> str:
+def frozen(folder: Path, today: dt.date, allow_past: str = "") -> str:
     """Why this issue's images must not be touched, or "" when they may be.
 
     Images are only (re)generated up to and including the publish date, and only
@@ -573,7 +575,7 @@ def frozen(folder: Path, today: dt.date) -> str:
     PNGs from anyone else (e.g. ChatGPT before v2.0, or a hand fix) are kept."""
     fm, _ = site.split_front_matter((folder / "issue.md").read_text(encoding="utf-8"))
     publish = site.to_date(fm.get("publish_date")) or site.to_date(folder.name)
-    if publish and publish < today:
+    if publish and publish < today and allow_past != folder.name:
         return f"发布日期 {publish} 已过，图片不再改动"
     on_disk = {p.name: p for p in (folder / "images").glob("*.png")}
     if not on_disk:
@@ -591,6 +593,9 @@ def main() -> int:
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--force", action="store_true",
                         help="render even when the data has not changed (the guard still applies)")
+    parser.add_argument("--allow-past", default="", metavar="DATE",
+                        help="re-render issue DATE even after its publish date "
+                             "(only for an issue not posted yet)")
     parser.add_argument("--out", type=Path,
                         help="write the PNGs to this folder instead, touching nothing in the issue")
     args = parser.parse_args()
@@ -610,7 +615,7 @@ def main() -> int:
         names = render(folder, model, args.out)
         print(f"{folder.name}: rendered {len(names)} images into {args.out}")
         return 0
-    reason = frozen(folder, today)
+    reason = frozen(folder, today, args.allow_past)
     digest = model_hash(model)
     rec = stamp(folder / "images" / HASH_FILE)
     up_to_date = bool(reason) or (not args.force and rec is not None and rec[0] == digest)

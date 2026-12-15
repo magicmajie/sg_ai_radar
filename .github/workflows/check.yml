@@ -19,6 +19,11 @@ on:
     # 07:00 Singapore time every day, to catch changes on the official pages
     - cron: "0 23 * * *"
   workflow_dispatch:
+    inputs:
+      rerender:
+        description: "Re-render this issue's images even after its publish date, e.g. 2026-12-14 (only if it has not been posted)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -45,7 +50,9 @@ jobs:
       # data of the latest issue (or the renderer) has changed since the last run.
       - name: Check whether the latest issue's images are up to date
         id: images
-        run: python scripts/render_images.py --check
+        env:
+          RERENDER: ${{ inputs.rerender }}
+        run: python scripts/render_images.py --check --allow-past "$RERENDER"
       - name: Install Chromium and Chinese fonts
         if: steps.images.outputs.render == 'true'
         run: |
@@ -57,8 +64,10 @@ jobs:
         if: steps.images.outputs.render == 'true'
         # A layout problem keeps the previous images and is listed in checks/report.md.
         continue-on-error: true
+        env:
+          RERENDER: ${{ inputs.rerender }}
         run: |
-          if ! python scripts/render_images.py 2> "$RUNNER_TEMP/render.err"; then
+          if ! python scripts/render_images.py --allow-past "$RERENDER" 2> "$RUNNER_TEMP/render.err"; then
             cp "$RUNNER_TEMP/render.err" "$RUNNER_TEMP/render.log"
           fi
           cat "$RUNNER_TEMP/render.err" >&2
