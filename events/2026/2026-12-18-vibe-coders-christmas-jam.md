@@ -2,7 +2,7 @@
 id: 2026-12-18-vibe-coders-christmas-jam
 title: "Vibe Coders Christmas Jam: feat. Base44"
 category: tech
-status: waitlist
+status: closed
 start: 2026-12-18T19:00:00+08:00
 end: 2026-12-18T22:00:00+08:00
 format: offline
