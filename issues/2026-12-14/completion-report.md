@@ -37,3 +37,36 @@ GitHub 读写在本次补跑正常；初次定时执行失败原因未获得底�
 
 ## 9. 隐私检查
 无个人评分、私人行程、联系方式或密钥。
+
+
+## 第 2 次执行（2026-12-15 补核实）
+
+- DATA_SPEC v1.6；期刊 published；执行状态 partial（自动检查最终刷新尚未确认）。本轮限定4场，无新增其他候选。
+- MLSG：官方原始链接读取失败，带参数的同一 Meetup 活动页可读，确认12-16 18:45–20:45，Google Developers Space，80 Pasir Panjang Road。正文约21:00结束，与信息栏有差异；费用、报名状态及语言未确认。保留正文差异说明，并补 display_title。官方来源见活动文件。
+- AI BOT MEETUP：Eventbrite 确认12-18 14:00–16:00，免费门票但需有效 Grok Bot 订阅，SG Innovation，71 Ayer Rajah Crescent #04-01。AI 为核心且有动手练习，不属于纯推销 webinar。语言待核实。
+- 两场按报名链接、标题及日期查重（仓库目录与代码搜索无匹配）；新建2个文件并加入本期 events，无合并删除。期刊11场，原9张图片保持冻结；featured、image_text、images 均未修改。按检查报告将标题、正文及群消息数量从9改为11。
+- 65labs：Luma 确认地点 SQ Collective，场地方官网 https://www.sq-collective.com/about 确认 65 Mohamed Sultan Road, Level 4, Singapore 239003；移除 venue 待核实。
+- Vibe Coders：Luma https://luma.com/xmasbase44 明确 Registration Closed，正文亦确认容量原因停止报名。改 status: closed，与 registration.note 一致；自动化曾重新写为 waitlist，已再次修正。需工程侧检查自动状态映射，避免下一次覆盖。
+- 提交：65labs 24322c5；Vibe a64fce5、c1a5164；MLSG 2ac1a23、14b282b；AI BOT 2b4ba0b；期刊 6dc4140、fcb2062。AI BOT 首次创建遇到 GitHub 409（main 已移动至 2d5e2d2），刷新后成功。
+- 最后读取 main：Vibe waitlist；MLSG [status, price, language]。检查报告读回如下（可能尚未反映最后修正）：
+
+> # 自动检查报告
+> 
+> > 由 GitHub Actions 在每次推送后和每天早上自动生成（`scripts/check_events.py`、`scripts/auto_issue.py`），请勿手动修改。只列出当前仍存在的问题；自动修正过的内容见提交记录。
+> 
+> ## 最新一期
+> 
+> - 期刊：`2026-12-14`，11 场活动，9 张图片
+> - 网站：已上线
+> - 小红书素材包：未生成
+> 
+> 数据问题（解决后网站和素材包会自动更新）：
+> - “小红书正文”写的是 9 场，本期实际 11 场
+> - “群消息”写的是 9 场，本期实际 11 场
+> 
+> ## 即将举行的活动
+> 
+> 没有需要处理的问题。
+> 
+
+- 未生成、上传或修改任何图片；未修改 checks/report.md 或自动化；未提交个人报告或私人信息。
