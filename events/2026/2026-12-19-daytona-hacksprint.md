@@ -3,7 +3,7 @@ id: 2026-12-19-daytona-hacksprint
 title: "Daytona HackSprint Singapore - End of Year Hack"
 display_title: "Daytona HackSprint Singapore"
 category: tech
-status: open
+status: full
 start: 2026-12-19T14:00:00+08:00
 end: 2026-12-19T18:00:00+08:00
 format: offline
@@ -39,7 +39,7 @@ partners:
     role: community
 unverified: []
 source_url: https://luma.com/daytonasgdec
-verified_at: 2026-12-14
+verified_at: 2026-12-16
 ---
 
 ## 简介
