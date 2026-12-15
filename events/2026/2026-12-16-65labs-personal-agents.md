@@ -8,8 +8,10 @@ start: 2026-12-16T18:00:00+08:00
 end: 2026-12-16T21:00:00+08:00
 format: offline
 venue:
-  name: "SQ collective"
-  address: ""
+  name: "SQ Collective"
+  address: "65 Mohamed Sultan Road, Level 4, Singapore 239003"
+  area: Central
+  tba: false
 organizer:
   name: "65labs"
 event_type: meetup
@@ -28,9 +30,9 @@ card:
   audience: "个人智能体开发者及创业者"
   theme: "个人 Agent 产品设计与差异"
   highlights: "分享、社区 Demo 及分组交流"
-unverified: [language, venue]
+unverified: [language]
 source_url: https://luma.com/klwe7a0t
-verified_at: 2026-12-14
+verified_at: 2026-12-15
 ---
 
 ## 简介
