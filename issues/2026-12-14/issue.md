@@ -10,6 +10,8 @@ events:
   - 2026-12-15-ai-discovery-clinic
   - 2026-12-16-65labs-personal-agents
   - 2026-12-16-hermes-ai-agent-night
+  - 2026-12-16-mlsg-neurips-review
+  - 2026-12-18-ai-bot-meetup
   - 2026-12-18-vibe-coders-christmas-jam
   - 2026-12-19-daytona-hacksprint
   - 2026-12-20-physical-ai-hackathon
