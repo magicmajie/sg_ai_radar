@@ -3,7 +3,7 @@ id: 2026-12-16-65labs-personal-agents
 title: "65labs Unconference - how the world's leading ai labs think about personal agents"
 display_title: "65labs Unconference — Personal Agents"
 category: community
-status: open
+status: waitlist
 start: 2026-12-16T18:00:00+08:00
 end: 2026-12-16T21:00:00+08:00
 format: offline
@@ -32,7 +32,7 @@ card:
   highlights: "分享、社区 Demo 及分组交流"
 unverified: [language]
 source_url: https://luma.com/klwe7a0t
-verified_at: 2026-12-15
+verified_at: 2026-12-16
 ---
 
 ## 简介
