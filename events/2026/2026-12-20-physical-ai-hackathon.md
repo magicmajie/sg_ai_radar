@@ -3,7 +3,7 @@ id: 2026-12-20-physical-ai-hackathon
 title: "Physical AI Hackathon by Hebbian Robotics & OpenAI"
 display_title: "Physical AI Hackathon"
 category: tech
-status: open
+status: waitlist
 start: 2026-12-20T09:00:00+08:00
 end: 2026-12-20T19:00:00+08:00
 format: offline
@@ -29,7 +29,7 @@ registration:
   note: "需报名并通过审核"
 unverified: [language]
 source_url: https://luma.com/8lkh4gy4
-verified_at: 2026-12-14
+verified_at: 2026-12-17
 ---
 
 ## 简介
