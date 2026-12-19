@@ -2,7 +2,7 @@
 id: 2026-12-22-codex-community-hackathon
 title: "Codex Community Hackathon - Singapore"
 category: tech
-status: open
+status: full
 start: 2026-12-22T10:00:00+08:00
 end: 2026-12-22T19:00:00+08:00
 format: offline
@@ -31,7 +31,7 @@ card:
   highlights: "组队开发与项目 Demo"
 unverified: ["language"]
 source_url: https://luma.com/shipmas-with-codexsg
-verified_at: 2026-12-14
+verified_at: 2026-12-19
 ---
 
 ## 简介
