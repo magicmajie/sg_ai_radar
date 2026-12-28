@@ -20,7 +20,7 @@ labels: [社区, 跨年]
 audience: [developers, founders, general]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/aibuilders2027
@@ -31,7 +31,7 @@ card:
   audience: AI 开发者、创业者和社区成员
   theme: AI 项目经验与新一年发展机会
   highlights: 跨年聚会与社区自由交流
-unverified: [price, language]
+unverified: [language]
 source_url: https://luma.com/aibuilders2027
 verified_at: 2026-12-28
 ---

@@ -20,7 +20,7 @@ labels: [Agent, 评测]
 audience: [developers, researchers]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/3ydgs1c0
@@ -32,7 +32,7 @@ card:
   audience: Agent 开发者、研究人员与评测工程师
   theme: Agent 行为轨迹及系统化评测
   highlights: 三场技术分享，涵盖生产级语音 Agent
-unverified: [price, language]
+unverified: [language]
 source_url: https://luma.com/3ydgs1c0
 verified_at: 2026-12-28
 ---

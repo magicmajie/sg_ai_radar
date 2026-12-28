@@ -19,14 +19,14 @@ labels: [工业AI, CAD/CAM]
 audience: [developers, business, product]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/u2lz5w7d
   platform: luma
   requires_approval: true
   note: 需注册并通过审核
-unverified: [price, language]
+unverified: [language]
 source_url: https://luma.com/u2lz5w7d
 verified_at: 2026-12-28
 ---

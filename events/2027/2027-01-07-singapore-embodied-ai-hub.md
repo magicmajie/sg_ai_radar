@@ -20,7 +20,7 @@ labels: [具身智能, 机器人]
 audience: [developers, researchers]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/qa7ifazz
@@ -32,7 +32,7 @@ card:
   audience: 机器人开发者与具身智能研究人员
   theme: 具身智能评测、基准与机器人基础模型
   highlights: EAIC 研究项目及生态建设方向分享
-unverified: [price, language]
+unverified: [language]
 source_url: https://luma.com/qa7ifazz
 verified_at: 2026-12-28
 ---

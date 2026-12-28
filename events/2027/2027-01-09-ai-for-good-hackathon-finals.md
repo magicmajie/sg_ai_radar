@@ -18,7 +18,7 @@ labels: [路演, 公益AI]
 audience: [students, founders, investors, general]
 language: unknown
 price:
-  type: unknown
+  type: free
   note: ""
 registration:
   url: https://luma.com/qq1ekqto
@@ -29,7 +29,7 @@ card:
   audience: 学生、创业者、教育者及行业从业者
   theme: 用 AI 解决社会与环境挑战
   highlights: 十二支学生决赛队伍进行创业项目路演
-unverified: [price, language, venue]
+unverified: [language, venue]
 source_url: https://luma.com/qq1ekqto
 verified_at: 2026-12-28
 ---
