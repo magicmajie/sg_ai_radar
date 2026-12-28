@@ -44,4 +44,4 @@ Lorong AI 的 AI Wednesdays 技术分享，探讨如何超越最终答案的正�
 适合正在开发多步骤 Agent、设计测试流程或研究 Agent 可靠性的技术人员。
 
 ## 注意事项
-报名需审核，请从 Vidacity 的 Entrance B 进入；费用及活动语言待核实。
+报名需审核，请从 Vidacity 的 Entrance B 进入；活动语言待核实。
