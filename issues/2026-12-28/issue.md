@@ -1,6 +1,6 @@
 ---
 id: 2026-12-28
-status: draft
+status: published
 publish_date: 2026-12-28
 period_start: 2026-12-28
 period_end: 2027-01-10
@@ -47,7 +47,16 @@ image_text:
     - 候补活动请留意名额通知
     - 动手活动请携带电脑和充电器
     - 出发前确认时间及具体场地
-images: []
+images:
+  - 01-cover.png
+  - 02-overview.png
+  - 03-list-tech.png
+  - 04-list-community.png
+  - 05-featured-2026-12-31-ai-builders-countdown-party.png
+  - 06-featured-2027-01-06-agent-trajectories-evaluation-design.png
+  - 07-featured-2027-01-07-singapore-embodied-ai-hub.png
+  - 08-featured-2027-01-09-ai-for-good-hackathon-finals.png
+  - 09-focus.png
 ---
 
 ## 小红书正文
