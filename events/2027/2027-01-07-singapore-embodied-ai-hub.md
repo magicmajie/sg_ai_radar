@@ -44,4 +44,4 @@ Singapore Embodied AI Colloquium 系列技术分享，EAIC 执行主任He Ruijie
 适合关注机器人学习、物理 AI 和新加坡具身智能研究生态的开发者及研究人员。
 
 ## 注意事项
-费用及活动语言待核实。
+活动语言待核实。
