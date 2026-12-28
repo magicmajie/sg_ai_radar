@@ -109,3 +109,23 @@ type: completion-report
 ### 9. 隐私检查
 
 未提交个人报告、个人评分、私人行程、私人信息、密钥或原始海报。仅写入 events/ 和 issues/2026-12-28/ 下指定文件，未修改脚本、workflow、checks/report.md 或其他期刊。
+
+### 10. 第 1 次执行的最终回读补记（2026-12-28）
+
+初次提交本报告之后回读 main，自动化已完成本期处理：
+
+- checks/report.md 显示 2026-12-28 期 6 场活动、9 张图片，网站已上线、小红书素材包已生成，没有需处理的检查问题。
+- issue.md 的 status 已由自动化从 draft 改成 published，images 由自动化填写为 9 张图片。未手工修改上述两个字段。
+- 六个活动文件的 price.type 均为 free；此前五个活动的 price 已由自动化从 unverified 移除。AI Jam 002 的报名审核信息也已由自动化补充。
+- 仅同步删除活动正文及期刊文案中的过时费用待核实提示，未改动自动化核实出的字段。逐文件修正提交如下：
+
+| 文件 | 提交 hash |
+|---|---|
+| `events/2026/2026-12-31-ai-builders-countdown-party.md` | `7425d1242b45a49aa63630e8f538f3f12d3f0c93` |
+| `events/2027/2027-01-06-agent-trajectories-evaluation-design.md` | `ccab1a872cdd4371e5df97a4beb332281b89a795` |
+| `events/2027/2027-01-07-ai-agent-cad-cam.md` | `27ed561a21dae2c1d1f779efd6144746d3dddbb5` |
+| `events/2027/2027-01-07-singapore-embodied-ai-hub.md` | `43ff6c453a566667cbeaaa51bc9ea585b9b96232` |
+| `events/2027/2027-01-09-ai-for-good-hackathon-finals.md` | `8ce7e85faff4a4275faa30b1923b53a134586ee7` |
+| `issues/2026-12-28/issue.md` | `9d37dd599c68bf733db892f8c9b727508d9bee66` |
+
+**最终仍待核实：**六场活动的 language 均为 unknown；AI for Good Hackathon Finals 的 venue 仍待确认具体讲堂（已知 COM1 楼栋和地址）。没有待核实的开始时间、结束时间、费用或报名链接。六个活动及 issue.md 再次回读确认存在；本期数量未变化。初次完成报告提交为 `d9aa2d34bfd673291fe0796c313595d680a3eb0b`。本补记不改变收录范围或隐私检查结论。
