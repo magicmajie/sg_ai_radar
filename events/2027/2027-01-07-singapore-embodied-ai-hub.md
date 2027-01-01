@@ -3,7 +3,7 @@ id: 2027-01-07-singapore-embodied-ai-hub
 title: "Establishing Singapore as a Leading Embodied AI Hub"
 display_title: "Singapore as a Leading Embodied AI Hub"
 category: tech
-status: open
+status: waitlist
 start: 2027-01-07T15:00:00+08:00
 end: 2027-01-07T16:30:00+08:00
 format: offline
@@ -34,7 +34,7 @@ card:
   highlights: EAIC 研究项目及生态建设方向分享
 unverified: [language]
 source_url: https://luma.com/qa7ifazz
-verified_at: 2026-12-28
+verified_at: 2027-01-01
 ---
 
 ## 简介
